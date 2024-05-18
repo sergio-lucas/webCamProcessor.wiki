@@ -1,4 +1,4 @@
-[github-wiki-example](../wiki/Home) / EventEmitter
+[webCamProcessor](../wiki/Home) / EventEmitter
 
 # EventEmitter
 

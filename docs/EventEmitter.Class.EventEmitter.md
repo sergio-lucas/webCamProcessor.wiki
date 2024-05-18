@@ -1,4 +1,4 @@
-[github-wiki-example](../wiki/Home) / [EventEmitter](../wiki/EventEmitter) / EventEmitter
+[webCamProcessor](../wiki/Home) / [EventEmitter](../wiki/EventEmitter) / EventEmitter
 
 # Class: EventEmitter
 

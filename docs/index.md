@@ -1,4 +1,4 @@
-[github-wiki-example](../wiki/Home) / index
+[webCamProcessor](../wiki/Home) / index
 
 # index
 

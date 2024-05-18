@@ -1,4 +1,4 @@
-[github-wiki-example](../wiki/Home) / [IWebCamEvents](../wiki/IWebCamEvents) / EventType
+[webCamProcessor](../wiki/Home) / [IWebCamEvents](../wiki/IWebCamEvents) / EventType
 
 # Enumeration: EventType
 

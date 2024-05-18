@@ -1,4 +1,4 @@
-[github-wiki-example](../wiki/Home) / IWebCamEvents
+[webCamProcessor](../wiki/Home) / IWebCamEvents
 
 # IWebCamEvents
 

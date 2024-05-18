@@ -1,4 +1,4 @@
-[github-wiki-example](../wiki/Home) / interfaces
+[webCamProcessor](../wiki/Home) / interfaces
 
 # interfaces
 

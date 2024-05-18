@@ -1,4 +1,4 @@
-[github-wiki-example](../wiki/Home) / FaceCheckBridge
+[webCamProcessor](../wiki/Home) / FaceCheckBridge
 
 # FaceCheckBridge
 

@@ -1,4 +1,4 @@
-[github-wiki-example](../wiki/Home) / [interfaces](../wiki/interfaces) / BridgeReceivedMessage
+[webCamProcessor](../wiki/Home) / [interfaces](../wiki/interfaces) / BridgeReceivedMessage
 
 # Interface: BridgeReceivedMessage
 

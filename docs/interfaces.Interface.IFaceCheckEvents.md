@@ -1,4 +1,4 @@
-[github-wiki-example](../wiki/Home) / [interfaces](../wiki/interfaces) / IFaceCheckEvents
+[webCamProcessor](../wiki/Home) / [interfaces](../wiki/interfaces) / IFaceCheckEvents
 
 # Interface: IFaceCheckEvents
 

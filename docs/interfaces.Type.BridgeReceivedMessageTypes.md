@@ -1,4 +1,4 @@
-[github-wiki-example](../wiki/Home) / [interfaces](../wiki/interfaces) / BridgeReceivedMessageTypes
+[webCamProcessor](../wiki/Home) / [interfaces](../wiki/interfaces) / BridgeReceivedMessageTypes
 
 # Type alias: BridgeReceivedMessageTypes
 

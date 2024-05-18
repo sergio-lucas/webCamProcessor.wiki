@@ -1,4 +1,4 @@
-[github-wiki-example](../wiki/Home) / [WebCam](../wiki/WebCam) / WebCam
+[webCamProcessor](../wiki/Home) / [WebCam](../wiki/WebCam) / WebCam
 
 # Class: WebCam
 

@@ -1,4 +1,4 @@
-[github-wiki-example](../wiki/Home) / [EventEmitter](../wiki/EventEmitter) / IEventEmitter
+[webCamProcessor](../wiki/Home) / [EventEmitter](../wiki/EventEmitter) / IEventEmitter
 
 # Interface: IEventEmitter
 

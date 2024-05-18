@@ -1,4 +1,4 @@
-[github-wiki-example](../wiki/Home) / [FaceCheck](../wiki/FaceCheck) / faceDetector
+[webCamProcessor](../wiki/Home) / [FaceCheck](../wiki/FaceCheck) / faceDetector
 
 # Function: faceDetector()
 

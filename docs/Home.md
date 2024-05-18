@@ -1,4 +1,4 @@
-# github-wiki-example
+# webCamProcessor
 
 ## Modules
 

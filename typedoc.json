@@ -7,7 +7,7 @@
 // }
 {
   "$schema": "https://typedoc-plugin-markdown.org/schema.json",
-  "name": "github-wiki-example",
+  "name": "webCamProcessor",
   "entryPoints": ["../src/library/*"],
   "plugin": ["typedoc-plugin-markdown", "typedoc-github-wiki-theme"],
   "readme": "none",
