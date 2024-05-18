@@ -1,2 +1,2 @@
-Welcome to the webCamProcessor wiki!
+aWelcome to the webCamProcessor wiki!
 ## Added changes
