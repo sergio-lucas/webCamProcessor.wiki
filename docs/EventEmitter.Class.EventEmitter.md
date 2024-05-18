@@ -46,7 +46,7 @@
 
 #### Source
 
-[EventEmitter.ts:43](https://github.com/sergio-lucas/webCamProcessor/blob/2afa59ae151018eb41c646be223d8e4344188034/src/library/EventEmitter.ts#L43)
+[EventEmitter.ts:51](https://github.com/sergio-lucas/webCamProcessor/blob/a9c7104886a0e77a623dd559fe9f6a78c3dafa38/src/library/EventEmitter.ts#L51)
 
 ***
 
@@ -77,7 +77,7 @@ EventEmitter
 
 #### Source
 
-[EventEmitter.ts:33](https://github.com/sergio-lucas/webCamProcessor/blob/2afa59ae151018eb41c646be223d8e4344188034/src/library/EventEmitter.ts#L33)
+[EventEmitter.ts:41](https://github.com/sergio-lucas/webCamProcessor/blob/a9c7104886a0e77a623dd559fe9f6a78c3dafa38/src/library/EventEmitter.ts#L41)
 
 ***
 
@@ -108,4 +108,4 @@ EventEmitter
 
 #### Source
 
-[EventEmitter.ts:19](https://github.com/sergio-lucas/webCamProcessor/blob/2afa59ae151018eb41c646be223d8e4344188034/src/library/EventEmitter.ts#L19)
+[EventEmitter.ts:27](https://github.com/sergio-lucas/webCamProcessor/blob/a9c7104886a0e77a623dd559fe9f6a78c3dafa38/src/library/EventEmitter.ts#L27)
