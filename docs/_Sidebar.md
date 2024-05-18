@@ -1,9 +1,9 @@
 ## API
 
-### Classes
-
-- [EventEmitter](../wiki/Class.EventEmitter)
-
-### Interfaces
-
-- [IEventEmitter](../wiki/Interface.IEventEmitter)
+- [EventEmitter](../wiki/EventEmitter)
+- [FaceCheck](../wiki/FaceCheck)
+- [FaceCheckBridge](../wiki/FaceCheckBridge)
+- [IWebCamEvents](../wiki/IWebCamEvents)
+- [WebCam](../wiki/WebCam)
+- [index](../wiki/index)
+- [interfaces](../wiki/interfaces)

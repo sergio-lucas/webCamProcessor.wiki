@@ -1,13 +1,13 @@
 # github-wiki-example
 
-## Classes
+## Modules
 
-| Class | Description |
+| Module | Description |
 | :------ | :------ |
-| [EventEmitter](../wiki/Class.EventEmitter) | - |
-
-## Interfaces
-
-| Interface | Description |
-| :------ | :------ |
-| [IEventEmitter](../wiki/Interface.IEventEmitter) | - |
+| [EventEmitter](../wiki/EventEmitter) | - |
+| [FaceCheck](../wiki/FaceCheck) | - |
+| [FaceCheckBridge](../wiki/FaceCheckBridge) | - |
+| [IWebCamEvents](../wiki/IWebCamEvents) | - |
+| [WebCam](../wiki/WebCam) | - |
+| [index](../wiki/index) | - |
+| [interfaces](../wiki/interfaces) | - |

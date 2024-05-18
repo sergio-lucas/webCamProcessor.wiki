@@ -1,4 +1,4 @@
-[github-wiki-example](../wiki/Home) / IEventEmitter
+[github-wiki-example](../wiki/Home) / [EventEmitter](../wiki/EventEmitter) / IEventEmitter
 
 # Interface: IEventEmitter
 

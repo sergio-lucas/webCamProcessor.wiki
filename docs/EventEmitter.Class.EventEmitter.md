@@ -1,20 +1,25 @@
-[github-wiki-example](../wiki/Home) / EventEmitter
+[github-wiki-example](../wiki/Home) / [EventEmitter](../wiki/EventEmitter) / EventEmitter
 
 # Class: EventEmitter
 
+## Extended by
+
+- [`FaceCheckBridge`](../wiki/FaceCheckBridge.Class.FaceCheckBridge)
+- [`WebCam`](../wiki/WebCam.Class.WebCam)
+
 ## Implements
 
-- [`IEventEmitter`](../wiki/Interface.IEventEmitter)
+- [`IEventEmitter`](../wiki/EventEmitter.Interface.IEventEmitter)
 
 ## Constructors
 
 ### new EventEmitter()
 
-> **new EventEmitter**(): [`EventEmitter`](../wiki/Class.EventEmitter)
+> **new EventEmitter**(): [`EventEmitter`](../wiki/EventEmitter.Class.EventEmitter)
 
 #### Returns
 
-[`EventEmitter`](../wiki/Class.EventEmitter)
+[`EventEmitter`](../wiki/EventEmitter.Class.EventEmitter)
 
 ## Properties
 
@@ -41,7 +46,7 @@
 
 #### Source
 
-[EventEmitter.ts:43](https://github.com/sergio-lucas/webCamProcessor/blob/6ec99c093243e48aa46885d7ba70373aa2abf561/src/library/EventEmitter.ts#L43)
+[EventEmitter.ts:43](https://github.com/sergio-lucas/webCamProcessor/blob/2afa59ae151018eb41c646be223d8e4344188034/src/library/EventEmitter.ts#L43)
 
 ***
 
@@ -64,7 +69,7 @@ Remove event listener. Remove callback from array
 
 #### Implementation of
 
-[`IEventEmitter`](../wiki/Interface.IEventEmitter).`off`
+[`IEventEmitter`](../wiki/EventEmitter.Interface.IEventEmitter).`off`
 
 #### Memberof
 
@@ -72,7 +77,7 @@ EventEmitter
 
 #### Source
 
-[EventEmitter.ts:33](https://github.com/sergio-lucas/webCamProcessor/blob/6ec99c093243e48aa46885d7ba70373aa2abf561/src/library/EventEmitter.ts#L33)
+[EventEmitter.ts:33](https://github.com/sergio-lucas/webCamProcessor/blob/2afa59ae151018eb41c646be223d8e4344188034/src/library/EventEmitter.ts#L33)
 
 ***
 
@@ -95,7 +100,7 @@ Add event listener. Push it to the events array and invoke by calling emit
 
 #### Implementation of
 
-[`IEventEmitter`](../wiki/Interface.IEventEmitter).`on`
+[`IEventEmitter`](../wiki/EventEmitter.Interface.IEventEmitter).`on`
 
 #### Memberof
 
@@ -103,4 +108,4 @@ EventEmitter
 
 #### Source
 
-[EventEmitter.ts:19](https://github.com/sergio-lucas/webCamProcessor/blob/6ec99c093243e48aa46885d7ba70373aa2abf561/src/library/EventEmitter.ts#L19)
+[EventEmitter.ts:19](https://github.com/sergio-lucas/webCamProcessor/blob/2afa59ae151018eb41c646be223d8e4344188034/src/library/EventEmitter.ts#L19)
