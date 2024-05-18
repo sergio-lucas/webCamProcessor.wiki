@@ -10,6 +10,14 @@ EventEmitter
 
 ## Implements
 
+## Example
+
+```ts
+const emitter = new EventEmitter();
+emitter.on('event', (payload) => console.log(payload));
+emitter.emit('event', 'Hello, world!');
+```
+
 ## Extends
 
 - [`EventEmitter`](../wiki/EventEmitter.Class.EventEmitter)
@@ -83,7 +91,7 @@ EventEmitter
 
 #### Source
 
-[EventEmitter.ts:59](https://github.com/sergio-lucas/webCamProcessor/blob/5a95a8a620acfdd29c8b0e7cb54e8cc10ad5d2ba/src/library/EventEmitter.ts#L59)
+[EventEmitter.ts:66](https://github.com/sergio-lucas/webCamProcessor/blob/5a95a8a620acfdd29c8b0e7cb54e8cc10ad5d2ba/src/library/EventEmitter.ts#L66)
 
 ***
 
@@ -128,7 +136,7 @@ EventEmitter
 
 #### Source
 
-[EventEmitter.ts:49](https://github.com/sergio-lucas/webCamProcessor/blob/5a95a8a620acfdd29c8b0e7cb54e8cc10ad5d2ba/src/library/EventEmitter.ts#L49)
+[EventEmitter.ts:56](https://github.com/sergio-lucas/webCamProcessor/blob/5a95a8a620acfdd29c8b0e7cb54e8cc10ad5d2ba/src/library/EventEmitter.ts#L56)
 
 ***
 
