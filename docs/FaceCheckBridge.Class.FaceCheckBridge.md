@@ -2,6 +2,14 @@
 
 # Class: FaceCheckBridge
 
+EventEmitter class
+
+## Export
+
+EventEmitter
+
+## Implements
+
 ## Extends
 
 - [`EventEmitter`](../wiki/EventEmitter.Class.EventEmitter)
@@ -28,7 +36,7 @@
 
 #### Source
 
-[FaceCheckBridge.ts:16](https://github.com/sergio-lucas/webCamProcessor/blob/a9c7104886a0e77a623dd559fe9f6a78c3dafa38/src/library/FaceCheckBridge.ts#L16)
+[FaceCheckBridge.ts:16](https://github.com/sergio-lucas/webCamProcessor/blob/ca1097a0140fae08687c8baf95e072cccc3b3837/src/library/FaceCheckBridge.ts#L16)
 
 ## Properties
 
@@ -50,7 +58,7 @@
 
 #### Source
 
-[FaceCheckBridge.ts:58](https://github.com/sergio-lucas/webCamProcessor/blob/a9c7104886a0e77a623dd559fe9f6a78c3dafa38/src/library/FaceCheckBridge.ts#L58)
+[FaceCheckBridge.ts:58](https://github.com/sergio-lucas/webCamProcessor/blob/ca1097a0140fae08687c8baf95e072cccc3b3837/src/library/FaceCheckBridge.ts#L58)
 
 ***
 
@@ -75,7 +83,7 @@
 
 #### Source
 
-[EventEmitter.ts:51](https://github.com/sergio-lucas/webCamProcessor/blob/a9c7104886a0e77a623dd559fe9f6a78c3dafa38/src/library/EventEmitter.ts#L51)
+[EventEmitter.ts:58](https://github.com/sergio-lucas/webCamProcessor/blob/ca1097a0140fae08687c8baf95e072cccc3b3837/src/library/EventEmitter.ts#L58)
 
 ***
 
@@ -89,7 +97,7 @@
 
 #### Source
 
-[FaceCheckBridge.ts:25](https://github.com/sergio-lucas/webCamProcessor/blob/a9c7104886a0e77a623dd559fe9f6a78c3dafa38/src/library/FaceCheckBridge.ts#L25)
+[FaceCheckBridge.ts:25](https://github.com/sergio-lucas/webCamProcessor/blob/ca1097a0140fae08687c8baf95e072cccc3b3837/src/library/FaceCheckBridge.ts#L25)
 
 ***
 
@@ -120,7 +128,7 @@ EventEmitter
 
 #### Source
 
-[EventEmitter.ts:41](https://github.com/sergio-lucas/webCamProcessor/blob/a9c7104886a0e77a623dd559fe9f6a78c3dafa38/src/library/EventEmitter.ts#L41)
+[EventEmitter.ts:48](https://github.com/sergio-lucas/webCamProcessor/blob/ca1097a0140fae08687c8baf95e072cccc3b3837/src/library/EventEmitter.ts#L48)
 
 ***
 
@@ -157,7 +165,7 @@ EventEmitter
 
 #### Source
 
-[FaceCheckBridge.ts:5](https://github.com/sergio-lucas/webCamProcessor/blob/a9c7104886a0e77a623dd559fe9f6a78c3dafa38/src/library/FaceCheckBridge.ts#L5)
+[FaceCheckBridge.ts:5](https://github.com/sergio-lucas/webCamProcessor/blob/ca1097a0140fae08687c8baf95e072cccc3b3837/src/library/FaceCheckBridge.ts#L5)
 
 ***
 
@@ -177,7 +185,7 @@ EventEmitter
 
 #### Source
 
-[FaceCheckBridge.ts:37](https://github.com/sergio-lucas/webCamProcessor/blob/a9c7104886a0e77a623dd559fe9f6a78c3dafa38/src/library/FaceCheckBridge.ts#L37)
+[FaceCheckBridge.ts:37](https://github.com/sergio-lucas/webCamProcessor/blob/ca1097a0140fae08687c8baf95e072cccc3b3837/src/library/FaceCheckBridge.ts#L37)
 
 ***
 
@@ -197,7 +205,7 @@ EventEmitter
 
 #### Source
 
-[FaceCheckBridge.ts:32](https://github.com/sergio-lucas/webCamProcessor/blob/a9c7104886a0e77a623dd559fe9f6a78c3dafa38/src/library/FaceCheckBridge.ts#L32)
+[FaceCheckBridge.ts:32](https://github.com/sergio-lucas/webCamProcessor/blob/ca1097a0140fae08687c8baf95e072cccc3b3837/src/library/FaceCheckBridge.ts#L32)
 
 ***
 
@@ -218,7 +226,7 @@ EventEmitter
 
 #### Source
 
-[FaceCheckBridge.ts:41](https://github.com/sergio-lucas/webCamProcessor/blob/a9c7104886a0e77a623dd559fe9f6a78c3dafa38/src/library/FaceCheckBridge.ts#L41)
+[FaceCheckBridge.ts:41](https://github.com/sergio-lucas/webCamProcessor/blob/ca1097a0140fae08687c8baf95e072cccc3b3837/src/library/FaceCheckBridge.ts#L41)
 
 ***
 
@@ -238,7 +246,7 @@ EventEmitter
 
 #### Source
 
-[FaceCheckBridge.ts:45](https://github.com/sergio-lucas/webCamProcessor/blob/a9c7104886a0e77a623dd559fe9f6a78c3dafa38/src/library/FaceCheckBridge.ts#L45)
+[FaceCheckBridge.ts:45](https://github.com/sergio-lucas/webCamProcessor/blob/ca1097a0140fae08687c8baf95e072cccc3b3837/src/library/FaceCheckBridge.ts#L45)
 
 ***
 
@@ -260,7 +268,7 @@ EventEmitter
 
 #### Source
 
-[FaceCheckBridge.ts:50](https://github.com/sergio-lucas/webCamProcessor/blob/a9c7104886a0e77a623dd559fe9f6a78c3dafa38/src/library/FaceCheckBridge.ts#L50)
+[FaceCheckBridge.ts:50](https://github.com/sergio-lucas/webCamProcessor/blob/ca1097a0140fae08687c8baf95e072cccc3b3837/src/library/FaceCheckBridge.ts#L50)
 
 ***
 
@@ -274,4 +282,4 @@ EventEmitter
 
 #### Source
 
-[FaceCheckBridge.ts:54](https://github.com/sergio-lucas/webCamProcessor/blob/a9c7104886a0e77a623dd559fe9f6a78c3dafa38/src/library/FaceCheckBridge.ts#L54)
+[FaceCheckBridge.ts:54](https://github.com/sergio-lucas/webCamProcessor/blob/ca1097a0140fae08687c8baf95e072cccc3b3837/src/library/FaceCheckBridge.ts#L54)

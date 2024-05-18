@@ -8,4 +8,4 @@
 
 | Class | Description |
 | :------ | :------ |
-| [FaceCheckBridge](../wiki/FaceCheckBridge.Class.FaceCheckBridge) | - |
+| [FaceCheckBridge](../wiki/FaceCheckBridge.Class.FaceCheckBridge) | EventEmitter class |

@@ -8,4 +8,4 @@
 
 | Class | Description |
 | :------ | :------ |
-| [WebCam](../wiki/WebCam.Class.WebCam) | - |
+| [WebCam](../wiki/WebCam.Class.WebCam) | EventEmitter class |

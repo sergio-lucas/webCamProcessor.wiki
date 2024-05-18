@@ -2,6 +2,14 @@
 
 # Class: WebCam
 
+EventEmitter class
+
+## Export
+
+EventEmitter
+
+## Implements
+
 ## Extends
 
 - [`EventEmitter`](../wiki/EventEmitter.Class.EventEmitter)
@@ -28,7 +36,7 @@
 
 #### Source
 
-[WebCam.ts:32](https://github.com/sergio-lucas/webCamProcessor/blob/a9c7104886a0e77a623dd559fe9f6a78c3dafa38/src/library/WebCam.ts#L32)
+[WebCam.ts:32](https://github.com/sergio-lucas/webCamProcessor/blob/ca1097a0140fae08687c8baf95e072cccc3b3837/src/library/WebCam.ts#L32)
 
 ## Properties
 
@@ -52,7 +60,7 @@
 
 #### Source
 
-[WebCam.ts:75](https://github.com/sergio-lucas/webCamProcessor/blob/a9c7104886a0e77a623dd559fe9f6a78c3dafa38/src/library/WebCam.ts#L75)
+[WebCam.ts:75](https://github.com/sergio-lucas/webCamProcessor/blob/ca1097a0140fae08687c8baf95e072cccc3b3837/src/library/WebCam.ts#L75)
 
 ## Methods
 
@@ -77,7 +85,7 @@
 
 #### Source
 
-[EventEmitter.ts:51](https://github.com/sergio-lucas/webCamProcessor/blob/a9c7104886a0e77a623dd559fe9f6a78c3dafa38/src/library/EventEmitter.ts#L51)
+[EventEmitter.ts:58](https://github.com/sergio-lucas/webCamProcessor/blob/ca1097a0140fae08687c8baf95e072cccc3b3837/src/library/EventEmitter.ts#L58)
 
 ***
 
@@ -108,7 +116,7 @@ EventEmitter
 
 #### Source
 
-[EventEmitter.ts:41](https://github.com/sergio-lucas/webCamProcessor/blob/a9c7104886a0e77a623dd559fe9f6a78c3dafa38/src/library/EventEmitter.ts#L41)
+[EventEmitter.ts:48](https://github.com/sergio-lucas/webCamProcessor/blob/ca1097a0140fae08687c8baf95e072cccc3b3837/src/library/EventEmitter.ts#L48)
 
 ***
 
@@ -145,7 +153,7 @@ EventEmitter
 
 #### Source
 
-[WebCam.ts:6](https://github.com/sergio-lucas/webCamProcessor/blob/a9c7104886a0e77a623dd559fe9f6a78c3dafa38/src/library/WebCam.ts#L6)
+[WebCam.ts:6](https://github.com/sergio-lucas/webCamProcessor/blob/ca1097a0140fae08687c8baf95e072cccc3b3837/src/library/WebCam.ts#L6)
 
 ***
 
@@ -159,7 +167,7 @@ EventEmitter
 
 #### Source
 
-[WebCam.ts:45](https://github.com/sergio-lucas/webCamProcessor/blob/a9c7104886a0e77a623dd559fe9f6a78c3dafa38/src/library/WebCam.ts#L45)
+[WebCam.ts:45](https://github.com/sergio-lucas/webCamProcessor/blob/ca1097a0140fae08687c8baf95e072cccc3b3837/src/library/WebCam.ts#L45)
 
 ***
 
@@ -179,7 +187,7 @@ EventEmitter
 
 #### Source
 
-[WebCam.ts:65](https://github.com/sergio-lucas/webCamProcessor/blob/a9c7104886a0e77a623dd559fe9f6a78c3dafa38/src/library/WebCam.ts#L65)
+[WebCam.ts:65](https://github.com/sergio-lucas/webCamProcessor/blob/ca1097a0140fae08687c8baf95e072cccc3b3837/src/library/WebCam.ts#L65)
 
 ***
 
@@ -205,7 +213,7 @@ WebCam
 
 #### Source
 
-[WebCam.ts:113](https://github.com/sergio-lucas/webCamProcessor/blob/a9c7104886a0e77a623dd559fe9f6a78c3dafa38/src/library/WebCam.ts#L113)
+[WebCam.ts:113](https://github.com/sergio-lucas/webCamProcessor/blob/ca1097a0140fae08687c8baf95e072cccc3b3837/src/library/WebCam.ts#L113)
 
 ***
 
@@ -219,7 +227,7 @@ WebCam
 
 #### Source
 
-[WebCam.ts:70](https://github.com/sergio-lucas/webCamProcessor/blob/a9c7104886a0e77a623dd559fe9f6a78c3dafa38/src/library/WebCam.ts#L70)
+[WebCam.ts:70](https://github.com/sergio-lucas/webCamProcessor/blob/ca1097a0140fae08687c8baf95e072cccc3b3837/src/library/WebCam.ts#L70)
 
 ***
 
@@ -239,7 +247,7 @@ WebCam
 
 #### Source
 
-[WebCam.ts:60](https://github.com/sergio-lucas/webCamProcessor/blob/a9c7104886a0e77a623dd559fe9f6a78c3dafa38/src/library/WebCam.ts#L60)
+[WebCam.ts:60](https://github.com/sergio-lucas/webCamProcessor/blob/ca1097a0140fae08687c8baf95e072cccc3b3837/src/library/WebCam.ts#L60)
 
 ***
 
@@ -253,7 +261,7 @@ WebCam
 
 #### Source
 
-[WebCam.ts:52](https://github.com/sergio-lucas/webCamProcessor/blob/a9c7104886a0e77a623dd559fe9f6a78c3dafa38/src/library/WebCam.ts#L52)
+[WebCam.ts:52](https://github.com/sergio-lucas/webCamProcessor/blob/ca1097a0140fae08687c8baf95e072cccc3b3837/src/library/WebCam.ts#L52)
 
 ***
 
@@ -273,7 +281,7 @@ WebCam
 
 #### Source
 
-[WebCam.ts:84](https://github.com/sergio-lucas/webCamProcessor/blob/a9c7104886a0e77a623dd559fe9f6a78c3dafa38/src/library/WebCam.ts#L84)
+[WebCam.ts:84](https://github.com/sergio-lucas/webCamProcessor/blob/ca1097a0140fae08687c8baf95e072cccc3b3837/src/library/WebCam.ts#L84)
 
 ***
 
@@ -293,4 +301,4 @@ WebCam
 
 #### Source
 
-[WebCam.ts:98](https://github.com/sergio-lucas/webCamProcessor/blob/a9c7104886a0e77a623dd559fe9f6a78c3dafa38/src/library/WebCam.ts#L98)
+[WebCam.ts:98](https://github.com/sergio-lucas/webCamProcessor/blob/ca1097a0140fae08687c8baf95e072cccc3b3837/src/library/WebCam.ts#L98)
