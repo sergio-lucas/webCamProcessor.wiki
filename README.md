@@ -1,9 +1,6 @@
-**libraries** • **Docs**
-
-***
-
 # Face detector for web browser docs
 This detector was tested on different browsers;
+
 
 ### API Documentation :card_index_dividers:	
 
@@ -50,13 +47,3 @@ API docs can be found here: [API](https://sergio-lucas.github.io/webCamProcessor
   dt: 0
 }
 ```
-
-## API Index
-
-### Classes
-
-- [EventEmitter](classes/EventEmitter.md)
-
-### Interfaces
-
-- [IEventEmitter](interfaces/IEventEmitter.md)
