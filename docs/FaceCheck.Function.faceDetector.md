@@ -38,4 +38,4 @@
 
 ## Source
 
-[FaceCheck.ts:8](https://github.com/sergio-lucas/webCamProcessor/blob/89e21ff7651df7c9a42565ddb9815d0201c26d0e/src/library/FaceCheck.ts#L8)
+[FaceCheck.ts:8](https://github.com/sergio-lucas/webCamProcessor/blob/0c4064fdd7dc5b168009dc042e1131be962332fc/src/library/FaceCheck.ts#L8)
