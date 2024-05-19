@@ -6,4 +6,4 @@
 
 ## Source
 
-[interfaces/index.ts:7](https://github.com/sergio-lucas/webCamProcessor/blob/5a95a8a620acfdd29c8b0e7cb54e8cc10ad5d2ba/src/library/interfaces/index.ts#L7)
+[interfaces/index.ts:7](https://github.com/sergio-lucas/webCamProcessor/blob/49a722fd1c8426dcef794aa8cd1b734405171166/src/library/interfaces/index.ts#L7)
